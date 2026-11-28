@@ -1,10 +1,11 @@
 # OptiHealth 360
+### Capacity & Patient-Flow Intelligence
+
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://optihealth-360.streamlit.app/)
 
 **Live Application:** https://optihealth-360.streamlit.app/
 
 **GitHub Repository:** https://github.com/AFB-M/OptiHealth-360
-### Capacity & Patient-Flow Intelligence
 
 **OptiHealth 360** is an exploratory health-system intelligence platform developed for the **10Analytics Global Hackathon 2026**.
 
