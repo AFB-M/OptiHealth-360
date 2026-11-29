@@ -1,0 +1,9 @@
+organisation_name,facility_name,unit_name,unit_type,reporting_period,activity_count,doctors_fte,nurses_fte,required_doctors_fte,required_nurses_fte,staffed_beds,occupied_beds,icu_beds_available,icu_beds_occupied,ed_attendances,ed_within_4h_count,elective_wait_weeks,burnout_index
+DEMO ONLY - NOT REAL,Demo Hospital A,Emergency Department,Emergency,2026-09,1200,4.0,12.0,4.5,15.0,,,,,1200,760,,76
+DEMO ONLY - NOT REAL,Demo Hospital B,Emergency Department,Emergency,2026-09,1000,5.0,17.0,4.0,14.0,,,,,1000,790,,58
+DEMO ONLY - NOT REAL,Demo Hospital C,Emergency Department,Emergency,2026-09,950,4.5,15.0,4.0,14.0,,,,,950,755,,55
+DEMO ONLY - NOT REAL,Demo Hospital D,Emergency Department,Emergency,2026-09,1500,5.0,18.0,4.5,16.0,,,,,1500,1180,,60
+DEMO ONLY - NOT REAL,Demo Hospital A,Emergency Department,Emergency,2026-10,1320,4.0,12.0,4.5,15.0,,,,,1320,740,,78
+DEMO ONLY - NOT REAL,Demo Hospital B,Emergency Department,Emergency,2026-10,1080,5.0,17.0,4.0,14.0,,,,,1080,810,,60
+DEMO ONLY - NOT REAL,Demo Hospital C,Emergency Department,Emergency,2026-10,1040,4.5,15.0,4.0,14.0,,,,,1040,800,,57
+DEMO ONLY - NOT REAL,Demo Hospital D,Emergency Department,Emergency,2026-10,1580,5.0,18.0,4.5,16.0,,,,,1580,1220,,62
