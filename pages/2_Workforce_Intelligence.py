@@ -5,7 +5,9 @@ import plotly.express as px
 from scipy.stats import spearmanr
 
 from src.data_service import get_processed_data
+from src.chart_theme import configure_plotly_theme
 
+configure_plotly_theme()
 
 # ==========================================
 # PAGE HEADER
