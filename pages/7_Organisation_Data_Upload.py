@@ -1,9 +1,13 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from src.chart_theme import configure_plotly_theme
+from src.chart_theme import (
+    configure_plotly_theme,
+    install_plotly_chart_styling
+)
 
 configure_plotly_theme()
+install_plotly_chart_styling(st)
 
 from src.organisation_upload import (
     ALL_COLUMNS,

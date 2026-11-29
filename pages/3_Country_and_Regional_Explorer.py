@@ -4,9 +4,13 @@ import pandas as pd
 import plotly.express as px
 
 from src.data_service import get_processed_data
-from src.chart_theme import configure_plotly_theme
+from src.chart_theme import (
+    configure_plotly_theme,
+    install_plotly_chart_styling
+)
 
 configure_plotly_theme()
+install_plotly_chart_styling(st)
 
 # ==========================================
 # PAGE HEADER

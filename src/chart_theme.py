@@ -14,7 +14,7 @@ CHART_COLORS = [
 
 
 def configure_plotly_theme():
-    """Apply consistent OptiHealth 360 styling to Plotly charts."""
+    """Apply consistent OptiHealth 360 chart styling."""
 
     pio.templates["optihealth_dark"] = go.layout.Template(
         layout=go.Layout(
@@ -37,7 +37,7 @@ def configure_plotly_theme():
             ),
 
             xaxis=dict(
-                title_font=dict(size=14, color="#F9FAFB"),
+                title_font=dict(size=16, color="#FFFFFF"),
                 tickfont=dict(size=12, color="#E5E7EB"),
                 gridcolor="#374151",
                 zerolinecolor="#4B5563",
@@ -45,7 +45,7 @@ def configure_plotly_theme():
             ),
 
             yaxis=dict(
-                title_font=dict(size=14, color="#F9FAFB"),
+                title_font=dict(size=16, color="#FFFFFF"),
                 tickfont=dict(size=12, color="#E5E7EB"),
                 gridcolor="#374151",
                 zerolinecolor="#4B5563",
@@ -69,3 +69,60 @@ def configure_plotly_theme():
     )
 
     pio.templates.default = "optihealth_dark"
+
+
+def style_chart(fig):
+    """Force visible axis titles on an individual Plotly figure."""
+
+    if isinstance(fig, go.Figure):
+        fig.update_xaxes(
+            title_font=dict(
+                family="Arial, sans-serif",
+                size=16,
+                color="#FFFFFF",
+            ),
+            automargin=True,
+        )
+
+        fig.update_yaxes(
+            title_font=dict(
+                family="Arial, sans-serif",
+                size=16,
+                color="#FFFFFF",
+            ),
+            automargin=True,
+        )
+
+    return fig
+
+
+def install_plotly_chart_styling(st):
+    """
+    Apply axis-title styling automatically whenever
+    Streamlit displays a Plotly chart.
+    """
+
+    original_plotly_chart = st.plotly_chart
+
+    # Prevent the function from being wrapped more than once.
+    if getattr(original_plotly_chart, "_optihealth_styled", False):
+        return
+
+    def styled_plotly_chart(*args, **kwargs):
+
+        # Support both positional and keyword figure arguments.
+        fig = args[0] if args else kwargs.get("figure_or_data")
+
+        if isinstance(fig, go.Figure):
+            style_chart(fig)
+
+        elif isinstance(fig, (list, tuple)):
+            for item in fig:
+                if isinstance(item, go.Figure):
+                    style_chart(item)
+
+        return original_plotly_chart(*args, **kwargs)
+
+    styled_plotly_chart._optihealth_styled = True
+
+    st.plotly_chart = styled_plotly_chart
