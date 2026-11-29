@@ -4,7 +4,6 @@ import pandas as pd
 
 from src.data_service import get_processed_data
 
-
 # ==========================================
 # PAGE HEADER
 # ==========================================
