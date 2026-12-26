@@ -15,7 +15,7 @@ The platform examines healthcare workforce availability, health-system capacity 
 
 ## The Problem
 
-Health systems face challenges associated with limited workforce availability, capacity constraints, delayed emergency care and growing elective-care waiting times.
+Healthcare systems struggle with staff shortages, limited resources, delays in emergency care, and long waiting times for planned treatments.
 
 These challenges can affect how healthcare resources are utilized and how efficiently services are delivered.
 
